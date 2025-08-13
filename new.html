@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Change and Button</title>
+</head>
+<body>
+    <img id="myImage" src="initial_image.jpg" alt="Initial Image">
+    <button id="myButton">Click Me</button>
+
+    <script>
+        const image = document.getElementById('myImage');
+        image.src = 'new_image.jpg';
+
+        const button = document.getElementById('myButton');
+
+        function buttonClicked() {
+            alert('Button Clicked!');
+        }
+
+        button.onclick = buttonClicked;
+
+    </script>
+</body>
+</html>
